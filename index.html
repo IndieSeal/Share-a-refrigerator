@@ -10,12 +10,47 @@
     <h1>Place something from your fridge, or... just a gift</h1>
     <p id="count">0 things in the fridge!</p>
 
-    <p id="hint" hidden>Tap the fridge wherever you want to place your object</p>
     <div id="fridge">
         <img id="fridgeImg" src="imgs/fridge.png">
     </div>
 
     <button id="leaveButton">Leave something in the fridge!</button>
-    <button id="cancelButton" hidden>cancel D:</button>
+    <button id="cancelButton" class="outline" hidden>cancel D:</button>
+    <p id="hint" hidden>Tap the fridge wherever you want to place your object</p>
+
+    <dialog id="writeBox">
+        <form id="form">
+            <h2>Place a message!</h2>
+
+            <label for="nameInput">Your name here...</label>
+            <input id="nameInput" type="text" maxlength="30" required>
+        
+            <label for="messageInput">Your name here...</label>
+            <textarea id="messageInput" type="text" maxlength="200" rows="4" required>Tell me about your fridge or something else idk :]</textarea>
+        
+            <b>Pick something to put in the fridge! :D</b>
+            <div id="picker">
+                <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png"></label>
+                <label><input type="radio" name="banana" value="gift2.png" checked><img src="gift2.png"></label>
+                <label><input type="radio" name="egg" value="gift3.png" checked><img src="gift3.png"></label>
+                <label><input type="radio" name="bread" value="gift4.png" checked><img src="gift4.png"></label>
+                <label><input type="radio" name="bacon" value="gift5.png" checked><img src="gift5.png"></label>
+                <label><input type="radio" name="water" value="gift6.png" checked><img src="gift6.png"></label>
+            </div>
+
+            <button type="submit">Put it in the FRIDGE! YEAH</button>
+            <button type="button" id="formCancel" class="outline">Cancel</button>
+        </form>
+    </dialog>
+    <dialog id="readBox">
+        <img id="readGift" width="80">
+        <p id="readMesage"></p>
+        <p id="readName" class="note"></p>
+        <button id="closeButton" class="outline">close</button>
+    </dialog>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+    <script src="index.js"></script>
 </body>
 </html>
