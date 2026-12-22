@@ -51,7 +51,7 @@ function showGift(gift){
     fridge.appendChild(image);
 
     giftCount = giftCount + 1;
-    count.textContent = "Items: " + giftCount;
+    count.textContent = giftCount + " things in the fridge!";
 }
 
 notebook.on("child_added", function (snapshot) {

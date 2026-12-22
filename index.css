@@ -37,7 +37,7 @@ h1{
 
 .gift{
     position: absolute;
-    width: 10%;
+    width: 15%;
     transform: translate(-50%, -50%);
 }
 
@@ -70,4 +70,20 @@ h1{
 #picker input:checked + img {
     border-color: green;
     background: #e5f3e9;
+}
+
+button{
+    font-size: 1rem;
+    padding: 8px;
+
+    border: solid transparent;
+    border-color: greenyellow;
+    border-radius: 8px;
+
+    background-color: white;
+    color: black;
+}
+
+.outline{
+    border-color: red;
 }

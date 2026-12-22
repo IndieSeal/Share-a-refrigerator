@@ -8,15 +8,15 @@
 </head>
 <body>
     <h1>Place something from your fridge, or... just a gift</h1>
-    <p id="count">0 things in the fridge!</p>
-
-    <div id="fridge">
-        <img id="fridgeImg" src="fridge.png">
-    </div>
+    <h2 id="count">0 things in the fridge!</h2>
 
     <button id="leaveButton">Leave something in the fridge!</button>
     <button id="cancelButton" class="outline" hidden>cancel D:</button>
     <p id="hint" hidden>Tap the fridge wherever you want to place your object</p>
+
+    <div id="fridge">
+        <img id="fridgeImg" src="fridge.png">
+    </div>
 
     <dialog id="writeBox">
         <form id="form">
@@ -25,8 +25,8 @@
             <label for="nameInput">Your name here...</label>
             <input id="nameInput" type="text" maxlength="30" required>
         
-            <label for="messageInput">Your name here...</label>
-            <textarea id="messageInput" type="text" maxlength="200" rows="4" required>Tell me about your fridge or something else idk :]</textarea>
+            <label for="messageInput">Tell me about your fridge or something else idk :]</label>
+            <textarea id="messageInput" type="text" maxlength="200" rows="4" required></textarea>
         
             <b>Pick something to put in the fridge! :D</b>
             <div id="picker">
