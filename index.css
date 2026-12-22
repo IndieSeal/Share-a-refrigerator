@@ -1,0 +1,46 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(19, 19, 71);
+    min-height: 100vh;
+
+    color: white;
+    text-align: center;
+}
+
+h1{
+    font-size: 30px;
+}
+
+#fridge{
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+
+#fridge.placing{
+    outline: 3px dashed gold;
+}
+
+#fridge.placing .gift{
+    pointer-events: none;
+}
+
+#fridgeImg{
+    display: block;
+    width: 300px;
+    max-width: 80vw;
+    height: auto;
+}
+
+.gift{
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+
+.gift:hover{
+    transform: translate(-50%, -50%) scale(1.2);
+}
